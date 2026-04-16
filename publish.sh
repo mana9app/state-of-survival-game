@@ -72,7 +72,7 @@ else
 fi
 
 # ── 9. Push (always — recovers from a previously failed push) ─────────────────
-git push -u origin main
+git push --force -u origin main
 
 echo ""
 echo "Done! [$COUNT] → github.com/${GITHUB_USER}/${GITHUB_REPO}"
